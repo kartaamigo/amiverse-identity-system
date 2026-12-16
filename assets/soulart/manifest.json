@@ -1,0 +1,17 @@
+{
+  "source": "soulart-logo.ai",
+  "objects": [
+    {
+      "file": "soulart-logo.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 39,
+      "bounds": [
+        -1.05999755859375,
+        239.63107299804688,
+        1921.59521484375,
+        843.89208984375
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "source": "reform-brandbook.ai",
+  "sha256": "e503fdaf4007d222cac671b00578acaf0a55a084c6898578ec1bd86f42191223",
+  "objects": [
+    {
+      "file": "reform-logo.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 12,
+      "bounds": [
+        120.27970123291016,
+        309.2637939453125,
+        1799.653076171875,
+        748.6080932617188
+      ]
+    },
+    {
+      "file": "reform-symbol.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 4,
+      "bounds": [
+        120.27970123291016,
+        309.2637939453125,
+        486.3937072753906,
+        748.6080932617188
+      ]
+    },
+    {
+      "file": "reform-wordmark.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 8,
+      "bounds": [
+        548.2435913085938,
+        396.1604309082031,
+        1799.653076171875,
+        566.3275756835938
+      ]
+    },
+    {
+      "file": "reform-grid.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 26,
+      "bounds": [
+        0.0,
+        0.0,
+        1920.0,
+        1080.0
+      ]
+    },
+    {
+      "file": "reform-corner.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 1,
+      "bounds": [
+        69.29739379882812,
+        61.089508056640625,
+        128.9573974609375,
+        120.74951171875
+      ]
+    },
+    {
+      "file": "reform-logo-dark.svg",
+      "page": 5,
+      "kind": "original vector paths",
+      "pathCount": 12,
+      "bounds": [
+        943.77099609375,
+        340.03143310546875,
+        1286.458251953125,
+        430.26959228515625
+      ]
+    },
+    {
+      "file": "reform-logo-white.svg",
+      "page": 5,
+      "kind": "original vector paths",
+      "pathCount": 12,
+      "bounds": [
+        941.9414672851562,
+        450.16473388671875,
+        1284.6287841796875,
+        540.4030151367188
+      ]
+    },
+    {
+      "file": "reform-construction.svg",
+      "page": 4,
+      "kind": "original vector paths",
+      "pathCount": 328,
+      "bounds": [
+        90.0,
+        180.0,
+        790.0,
+        440.0
+      ]
+    },
+    {
+      "file": "reform-clearspace.svg",
+      "page": 5,
+      "kind": "original vector paths",
+      "pathCount": 415,
+      "bounds": [
+        88.0,
+        250.0,
+        795.0,
+        498.0
+      ]
+    },
+    {
+      "file": "sezer-portrait.png",
+      "page": 3,
+      "kind": "original embedded raster",
+      "xref": 30,
+      "width": 899,
+      "height": 1243
+    },
+    {
+      "file": "visual-language.png",
+      "page": 9,
+      "kind": "original embedded raster",
+      "xref": 52,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "brand-applications.png",
+      "page": 10,
+      "kind": "original embedded raster",
+      "xref": 53,
+      "width": 1586,
+      "height": 992
+    },
+    {
+      "file": "founder-background.png",
+      "page": 3,
+      "kind": "original embedded raster",
+      "xref": 28,
+      "width": 1672,
+      "height": 940
+    },
+    {
+      "file": "color-background.png",
+      "page": 6,
+      "kind": "original embedded raster",
+      "xref": 44,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "pattern-grid.png",
+      "page": 8,
+      "kind": "original embedded raster",
+      "xref": 48,
+      "width": 445,
+      "height": 457
+    },
+    {
+      "file": "pattern-diagonal.png",
+      "page": 8,
+      "kind": "original embedded raster",
+      "xref": 49,
+      "width": 1671,
+      "height": 941
+    },
+    {
+      "file": "pattern-waves.png",
+      "page": 8,
+      "kind": "original embedded raster",
+      "xref": 50,
+      "width": 468,
+      "height": 452
+    },
+    {
+      "file": "textures.png",
+      "page": 8,
+      "kind": "original embedded raster",
+      "xref": 82,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "brand-reference-01.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 15,
+      "width": 1556,
+      "height": 1011
+    },
+    {
+      "file": "brand-reference-02.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 16,
+      "width": 1400,
+      "height": 1050
+    },
+    {
+      "file": "brand-reference-03.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 19,
+      "width": 2121,
+      "height": 1414
+    },
+    {
+      "file": "brand-reference-04.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 20,
+      "width": 1400,
+      "height": 700
+    },
+    {
+      "file": "brand-reference-05.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 21,
+      "width": 1400,
+      "height": 850
+    },
+    {
+      "file": "brand-reference-06.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 22,
+      "width": 1320,
+      "height": 917
+    },
+    {
+      "file": "brand-reference-07.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 23,
+      "width": 2048,
+      "height": 1536
+    },
+    {
+      "file": "brand-reference-08.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 24,
+      "width": 1289,
+      "height": 860
+    },
+    {
+      "file": "brand-reference-09.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 25,
+      "width": 1600,
+      "height": 1600
+    },
+    {
+      "file": "brand-reference-10.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 26,
+      "width": 4000,
+      "height": 2250
+    },
+    {
+      "file": "brand-reference-11.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 17,
+      "width": 800,
+      "height": 800
+    },
+    {
+      "file": "brand-reference-12.png",
+      "page": 2,
+      "kind": "original embedded raster",
+      "xref": 18,
+      "width": 2048,
+      "height": 2048
+    }
+  ]
+}
