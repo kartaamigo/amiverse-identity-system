@@ -12,6 +12,54 @@
         1921.59521484375,
         843.89208984375
       ]
+    },
+    {
+      "file": "soulart-symbol.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 33,
+      "bounds": [
+        -1.05999755859375,
+        239.63107299804688,
+        722.9200439453125,
+        843.89208984375
+      ]
+    },
+    {
+      "file": "soulart-wordmark.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 6,
+      "bounds": [
+        664.486328125,
+        308.5420837402344,
+        1921.59521484375,
+        796.9725341796875
+      ]
+    },
+    {
+      "file": "soulart-star.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 1,
+      "bounds": [
+        700.19970703125,
+        318.4015197753906,
+        804.8167114257812,
+        447.1325378417969
+      ]
+    },
+    {
+      "file": "soulart-stroke.svg",
+      "page": 1,
+      "kind": "original vector paths",
+      "pathCount": 3,
+      "bounds": [
+        989.3785400390625,
+        688.3519897460938,
+        1848.4659423828125,
+        781.7821655273438
+      ]
     }
   ]
 }

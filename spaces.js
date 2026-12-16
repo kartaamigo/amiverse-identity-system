@@ -62,6 +62,7 @@
     amiverse: { title: 'Amiverse', titleLines: 'Одна вселенная.<br>Множество<br><em>проявлений.</em>', copy: 'Краткий экскурс по авторской вселенной и её визуальному языку.', slugs: ['introduction', 'philosophy', 'architecture', 'language', 'identity', 'assets'], chapters: centerChapters },
     sezer: { title: 'Sezer / RE:FORM', titleLines: 'Технологии.<br>Новая форма.', copy: 'Цифровая личность Sezer и авторский брендбук RE:FORM.', slugs: ['introduction', 'philosophy', 'pixel', 'reform', 'logos', 'palette', 'typography', 'graphics', 'applications', 'assets'], chapters: sezerChapters }
   };
+  if (window.ExpandedBooks) ExpandedBooks.install(books);
   let positions = {};
   try { positions = JSON.parse(sessionStorage.getItem('amv-book-positions') || '{}'); } catch { /* Storage is optional. */ }
   const main = document.createElement('main');
@@ -87,6 +88,16 @@
       cover.querySelector('.cover-foot span:nth-child(2)').textContent = '00—05';
       cover.querySelector('.enter').href = '#/amiverse/contents';
       cover.querySelector('.cover-meta span:last-child').textContent = 'DOCUMENT 001 — V.0.2';
+      if (book.expanded) {
+        cover.querySelector('.cover-meta span:first-child').textContent = 'AMIVERSE / СИСТЕМА ИДЕНТИЧНОСТИ';
+        cover.querySelector('.cover-meta span:last-child').textContent = 'ДОКУМЕНТ 001 / ПРОЕКТ 1.0';
+        cover.querySelector('h1').innerHTML = 'Одна вселенная.<br><em>Множество форм.</em>';
+        cover.querySelector('.cover-bottom>p').innerHTML = 'Творчество. Технологии.<br>Пространство без фиксированной формы.';
+        cover.querySelector('.wordmark-note').textContent = 'Оригинальный леттеринг и знак';
+        cover.querySelector('.cover-foot span:first-child').textContent = 'БРЕНДБУК / 1920 × 1080 / ПРОЕКТ ДЛЯ УТВЕРЖДЕНИЯ';
+        cover.querySelector('.cover-foot span:nth-child(2)').textContent = '01—35';
+        cover.querySelector('.cover-foot span:last-child').textContent = 'Прокрутите к содержанию ↓';
+      }
     } else {
       cover = document.createElement('section');
       cover.className = 'direction-cover';
@@ -102,35 +113,44 @@
       cover.querySelector('h1').innerHTML = '<img class="soulart-hero-logo" src="assets/soulart/soulart-logo.svg" alt="SoulArt — оригинальный логотип" width="1922" height="600">';
       cover.querySelector('.direction-title>.technical').textContent = 'SOULART / АВТОРСКИЙ ЛОГОТИП';
       cover.querySelector('.direction-foot>.technical').textContent = 'ОРИГИНАЛЬНЫЕ КОНТУРЫ / ФИРМЕННЫЕ ЦВЕТА';
+      if (book.expanded) cover.querySelector('.direction-title>p').innerHTML = 'Творчество как способ быть собой.<br>Картавый Амиго / SoulArt';
     }
     const contents = originalContents.cloneNode(true);
     contents.id = `${key}-contents`;
-    contents.querySelector('.section-label span:last-child').textContent = `${book.title.toUpperCase()} / CONTENTS`;
+    contents.querySelector('.section-label span:last-child').textContent = `${book.title.toUpperCase()} / СОДЕРЖАНИЕ`;
     contents.querySelector('h2').innerHTML = book.titleLines;
     contents.querySelector('.contents-intro>p').textContent = book.copy;
     contents.querySelector('.edition strong').textContent = '0.2';
     contents.querySelector('.edition>span:last-child').textContent = key === 'soulart' ? 'Оригинальный логотип доступен в SVG и AI. Остальные разделы подготовлены для наполнения.' : key === 'amiverse' ? 'Обзор вселенной. Полные документы направлений находятся слева и справа.' : 'Обзор Sezer и визуальная система RE:FORM из отдельных авторских объектов.';
+    if (book.expanded) {
+      contents.querySelector('.edition strong').textContent='1.0';
+      contents.querySelector('.edition>span:last-child').textContent=key==='amiverse'?'35 разворотов. Авторские логотипы и проект изменяемой айдентики.':'Обложка и 22 раздела. Авторский логотип и полное текстовое наполнение.';
+    }
     const toc = contents.querySelector('nav');
     toc.removeAttribute('id');
     toc.setAttribute('aria-label', `Содержание ${book.title}`);
-    toc.innerHTML = book.chapters.map((chapter, i) => `<a class="toc-link" href="#/${key}/${book.slugs[i]}"><span>${num(i)}</span><span>${chapter.querySelector('h2').textContent}</span><span>↗</span></a>`).join('');
+    const pageNumber = i => book.expanded ? num(i+2) : num(i);
+    toc.innerHTML = (book.expanded?`<a class="toc-link" href="#/${key}/cover"><span>01</span><span>Обложка</span><span>↗</span></a>`:'')+book.chapters.map((chapter, i) => `<a class="toc-link" href="#/${key}/${book.slugs[i]}"><span>${pageNumber(i)}</span><span>${chapter.querySelector('h2').textContent}</span><span>↗</span></a>`).join('');
     const doc = document.createElement('div');
     doc.className = 'document';
-    doc.innerHTML = `<aside class="rail"><a href="#/${key}/contents">Содержание ↑</a><div class="rail-track" role="progressbar" aria-label="Прогресс чтения ${book.title}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><nav aria-label="Главы ${book.title}">${book.chapters.map((chapter, i) => `<a href="#/${key}/${book.slugs[i]}" title="${chapter.querySelector('h2').textContent}" aria-label="${num(i)} ${chapter.querySelector('h2').textContent}">${num(i)}</a>`).join('')}</nav><span class="reading-percentage">0%</span></aside><div class="book-chapters"></div>`;
+    doc.innerHTML = `<aside class="rail"><a href="#/${key}/contents">Содержание ↑</a><div class="rail-track" role="progressbar" aria-label="Прогресс чтения ${book.title}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><nav aria-label="Главы ${book.title}">${book.chapters.map((chapter, i) => `<a href="#/${key}/${book.slugs[i]}" title="${chapter.querySelector('h2').textContent}" aria-label="${pageNumber(i)} ${chapter.querySelector('h2').textContent}">${pageNumber(i)}</a>`).join('')}</nav><span class="reading-percentage">0%</span></aside><div class="book-chapters"></div>`;
     book.chapters.forEach((chapter, i) => {
       chapter.id = `${key}-${book.slugs[i]}`;
-      chapter.querySelector('.chapter-heading>span').textContent = num(i);
-      chapter.querySelector('.chapter-meta>span:first-child').textContent = `${key === 'sezer' && i >= 3 ? 'RE:FORM' : book.title.toUpperCase()} / ${num(i)}`;
-      chapter.querySelector('.chapter-meta>span:last-child').textContent = key === 'sezer' && i >= 3 ? 'АВТОРСКИЙ БРЕНДБУК / V.1.0' : 'IDENTITY SYSTEM / V.0.2';
+      if (!book.expanded) {
+        chapter.querySelector('.chapter-heading>span').textContent = num(i);
+        chapter.querySelector('.chapter-meta>span:first-child').textContent = `${key === 'sezer' && i >= 3 ? 'RE:FORM' : book.title.toUpperCase()} / ${num(i)}`;
+        chapter.querySelector('.chapter-meta>span:last-child').textContent = key === 'sezer' && i >= 3 ? 'АВТОРСКИЙ БРЕНДБУК / V.1.0' : 'IDENTITY SYSTEM / V.0.2';
+      }
       doc.querySelector('.book-chapters').append(chapter);
     });
     const footer = originalFooter.cloneNode(true);
-    footer.querySelector('span').innerHTML = `${book.title}<br>Identity system / Version 0.2`;
+    footer.querySelector('span').innerHTML = `${book.title}<br>${book.expanded?'Брендбук / Проект 1.0':'Система идентичности / Версия 0.2'}`;
     footer.querySelector('a').href = `#/${key}/cover`;
     panel.append(cover, contents, doc, footer);
     track.append(panel);
   }
   originalMain.replaceWith(main);
+  if (window.ExpandedBooks) ExpandedBooks.activate();
   const switcher = document.createElement('nav');
   switcher.className = 'space-switcher';
   switcher.setAttribute('aria-label', 'Направления Amiverse');
@@ -176,6 +196,12 @@
       a.classList.toggle('active', i === active);
       if (i === active) a.setAttribute('aria-current', 'location');
       else a.removeAttribute('aria-current');
+      if (i === active) {
+        const nav=a.parentElement;
+        const offset=a.offsetTop-nav.offsetTop;
+        if(offset<nav.scrollTop)nav.scrollTop=offset;
+        else if(offset+a.offsetHeight>nav.scrollTop+nav.clientHeight)nav.scrollTop=offset+a.offsetHeight-nav.clientHeight;
+      }
     });
   }
   function save() {
@@ -319,7 +345,9 @@
   main.addEventListener('touchcancel', () => { touch = null; }, { passive: true });
   document.querySelectorAll('[data-bg]').forEach(button => button.onclick = () => {
     const target = button.dataset.display || 'logo-display';
-    document.getElementById(target).className = `display ${button.dataset.bg}`;
+    const display=document.getElementById(target);
+    display.classList.remove('dark','light','gray');
+    display.classList.add(button.dataset.bg);
     document.querySelectorAll('[data-bg]').forEach(b => {
       if ((b.dataset.display || 'logo-display') === target) b.setAttribute('aria-pressed', String(b === button));
     });
