@@ -22,3 +22,4 @@
 @media(max-width:780px){.ii-accessory-spread{gap:20px;margin-top:64px}.ii-accessory-spread figcaption{font-size:8px}.ii-line-study svg{height:160px}}
 @media(max-width:500px){.ii-accessory-spread{grid-template-columns:1fr;gap:48px}.ii-accessory-spread figure{max-width:330px;width:100%;margin:auto}.ii-accessory-spread figcaption{font-size:9px}.ii-line-study svg{height:100px}}
 .ii-philosophy,.ii-graphic-spread{overflow:clip}.ii-manifest-symbol{pointer-events:none}
+.ii-book .ii-landscape img,.ii-photo-dialogue .ii-organic-mask,.ii-editorial-photo>figure>img{-webkit-mask-image:url('assets/interactive/photo-mask.svg');mask-image:url('assets/interactive/photo-mask.svg');-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;clip-path:none;border-radius:0}
