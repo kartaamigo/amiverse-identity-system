@@ -63,6 +63,7 @@
     sezer: { title: 'Sezer / RE:FORM', titleLines: 'Технологии.<br>Новая форма.', copy: 'Цифровая личность Sezer и авторский брендбук RE:FORM.', slugs: ['introduction', 'philosophy', 'pixel', 'reform', 'logos', 'palette', 'typography', 'graphics', 'applications', 'assets'], chapters: sezerChapters }
   };
   if (window.ExpandedBooks) ExpandedBooks.install(books);
+  if (window.InteractiveIdentity) InteractiveIdentity.install(books);
   let positions = {};
   try { positions = JSON.parse(sessionStorage.getItem('amv-book-positions') || '{}'); } catch { /* Storage is optional. */ }
   const main = document.createElement('main');
@@ -129,8 +130,8 @@
     const toc = contents.querySelector('nav');
     toc.removeAttribute('id');
     toc.setAttribute('aria-label', `Содержание ${book.title}`);
-    const pageNumber = i => book.expanded ? num(i+2) : num(i);
-    toc.innerHTML = (book.expanded?`<a class="toc-link" href="#/${key}/cover"><span>01</span><span>Обложка</span><span>↗</span></a>`:'')+book.chapters.map((chapter, i) => `<a class="toc-link" href="#/${key}/${book.slugs[i]}"><span>${pageNumber(i)}</span><span>${chapter.querySelector('h2').textContent}</span><span>↗</span></a>`).join('');
+    const pageNumber = i => book.interactive ? num(i+1) : book.expanded ? num(i+2) : num(i);
+    toc.innerHTML = (book.expanded&&!book.interactive?`<a class="toc-link" href="#/${key}/cover"><span>01</span><span>Обложка</span><span>↗</span></a>`:'')+book.chapters.map((chapter, i) => `<a class="toc-link" href="#/${key}/${book.slugs[i]}"><span>${pageNumber(i)}</span><span>${chapter.querySelector('h2').textContent}</span><span>↗</span></a>`).join('');
     const doc = document.createElement('div');
     doc.className = 'document';
     doc.innerHTML = `<aside class="rail"><a href="#/${key}/contents">Содержание ↑</a><div class="rail-track" role="progressbar" aria-label="Прогресс чтения ${book.title}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><nav aria-label="Главы ${book.title}">${book.chapters.map((chapter, i) => `<a href="#/${key}/${book.slugs[i]}" title="${chapter.querySelector('h2').textContent}" aria-label="${pageNumber(i)} ${chapter.querySelector('h2').textContent}">${pageNumber(i)}</a>`).join('')}</nav><span class="reading-percentage">0%</span></aside><div class="book-chapters"></div>`;
@@ -151,6 +152,7 @@
   }
   originalMain.replaceWith(main);
   if (window.ExpandedBooks) ExpandedBooks.activate();
+  if (window.InteractiveIdentity) InteractiveIdentity.activate();
   const switcher = document.createElement('nav');
   switcher.className = 'space-switcher';
   switcher.setAttribute('aria-label', 'Направления Amiverse');
@@ -262,11 +264,15 @@
     if (key === 'chapter-07') { key = 'sezer'; chapter = 'reform'; }
     if (!books[key]) key = 'amiverse';
     showSpace(key, initial);
+    if (key === 'amiverse') {
+      const aliases={naming:'introduction',history:'introduction',mission:'philosophy',values:'philosophy',creative:'architecture',sezer:'architecture',logo:'identity',wordmark:'identity',symbol:'identity',versions:'identity',backgrounds:'identity',construction:'identity',clearspace:'identity',minimum:'identity',correct:'identity',incorrect:'identity',typography:'palette',colors:'palette',patterns:'graphics',mascot:'graphics',dynamic:'motion',digital:'applications',social:'applications',merch:'applications',advertising:'applications',closing:'assets'};
+      chapter=aliases[chapter]||chapter;
+    }
     if (chapter) {
       const target = document.getElementById(`${key}-${chapter}`);
       if (target && books[key].panel.contains(target)) {
         const panel = books[key].panel;
-        panel.scrollTo({ top: panel.scrollTop + target.getBoundingClientRect().top - panel.getBoundingClientRect().top, behavior: initial || reducedMotion.matches ? 'instant' : 'smooth' });
+        panel.scrollTo({ top: panel.scrollTop + target.getBoundingClientRect().top - panel.getBoundingClientRect().top - (books[key].interactive && chapter!=='cover' && chapter!=='contents' ? panel.querySelector('.rail').offsetHeight : 0), behavior: initial || reducedMotion.matches ? 'instant' : 'smooth' });
       }
     }
   }
