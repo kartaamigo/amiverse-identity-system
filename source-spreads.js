@@ -13,6 +13,7 @@ window.AuthorSpreads=(()=>{
   if(n===2){['introduction','philosophy','language','identity','palette','graphics','social','applications','assets'].forEach((slug,i)=>link(svg,1010,214+i*82,840,75,'#/amiverse/'+slug,slug));}
   if(n===20)link(svg,1450,875,400,110,'#/amiverse/cover','Вернуться во вселенную');
   if(n===11){svg.querySelectorAll('text').forEach(t=>{if(/^#[0-9A-F]{6}$/i.test(t.textContent.trim())){t.style.cursor='pointer';t.setAttribute('role','button');t.setAttribute('tabindex','0');const copy=()=>{const btn=document.querySelector('[data-color="'+t.textContent.trim()+'"]');if(btn)btn.click()};t.addEventListener('click',copy);t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();copy()}});}});}
+  document.fonts.ready.then(()=>requestAnimationFrame(()=>{svg.querySelectorAll('a text').forEach(text=>{if(text.getAttribute('font-family')!=='AVInter')return;const parts=text.querySelectorAll('tspan');for(const part of parts.length?parts:[text]){const box=part.getBBox();if(!box.width)continue;const line=document.createElementNS(svg.namespaceURI,'path');line.setAttribute('d',`M${box.x} ${box.y+box.height+3}h${box.width}`);line.setAttribute('pathLength','1');line.setAttribute('class','sv-link-underline');line.setAttribute('aria-hidden','true');text.parentElement.append(line);}});}));
   node.dataset.loaded='true';
  }
  function register(n,markup){cache.set(n,markup);(waiting.get(n)||[]).forEach(node=>render(node,n,markup));waiting.delete(n);}
