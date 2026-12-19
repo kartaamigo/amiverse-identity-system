@@ -65,6 +65,7 @@
   if (window.ExpandedBooks) ExpandedBooks.install(books);
   if (window.InteractiveIdentity) InteractiveIdentity.install(books);
   if (window.BrandExperience) BrandExperience.install(books);
+  if (window.AuthorLayouts) AuthorLayouts.install(books);
   let positions = {};
   try { positions = JSON.parse(sessionStorage.getItem('amv-book-positions') || '{}'); } catch { /* Storage is optional. */ }
   const main = document.createElement('main');
@@ -155,6 +156,7 @@
   if (window.ExpandedBooks) ExpandedBooks.activate();
   if (window.InteractiveIdentity) InteractiveIdentity.activate();
   if (window.BrandExperience) BrandExperience.activate();
+  if (window.AuthorLayouts) AuthorLayouts.activate();
   const switcher = document.createElement('nav');
   switcher.className = 'space-switcher';
   switcher.setAttribute('aria-label', 'Направления Amiverse');

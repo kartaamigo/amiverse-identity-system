@@ -1,0 +1,155 @@
+{
+  "portrait": {
+    "file": "portrait.webp",
+    "source": "image-0afa3d9be5a7a3.jpg",
+    "size": [
+      1122,
+      1402
+    ],
+    "bytes": 286326
+  },
+  "sculpture": {
+    "file": "sculpture.webp",
+    "source": "image-f0a89bbf1fe7fe.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "bytes": 257948
+  },
+  "urban": {
+    "file": "urban.webp",
+    "source": "image-be729bac4f1d06.jpg",
+    "size": [
+      1672,
+      941
+    ],
+    "bytes": 263798
+  },
+  "tshirt": {
+    "file": "tshirt.webp",
+    "source": "image-4c7bb5549b1f36.jpg",
+    "size": [
+      1448,
+      1086
+    ],
+    "bytes": 490006
+  },
+  "merch": {
+    "file": "merch.webp",
+    "source": "image-a632eb1252a10f.jpg",
+    "size": [
+      1448,
+      1086
+    ],
+    "bytes": 456978
+  },
+  "tags": {
+    "file": "tags.webp",
+    "source": "image-e80fc99c85c511.jpg",
+    "size": [
+      1448,
+      1086
+    ],
+    "bytes": 580034
+  },
+  "visual-1": {
+    "file": "visual-1.webp",
+    "source": "image-512957ab406fae.jpg",
+    "size": [
+      1672,
+      942
+    ],
+    "bytes": 267662
+  },
+  "visual-2": {
+    "file": "visual-2.webp",
+    "source": "image-1c390fc8db450a.jpg",
+    "size": [
+      1124,
+      1405
+    ],
+    "bytes": 288396
+  },
+  "visual-3": {
+    "file": "visual-3.webp",
+    "source": "image-da4ca3d2f58797.jpg",
+    "size": [
+      1122,
+      1404
+    ],
+    "bytes": 332420
+  },
+  "visual-4": {
+    "file": "visual-4.webp",
+    "source": "image-cd9bcf494f5969.jpg",
+    "size": [
+      1122,
+      1402
+    ],
+    "bytes": 391242
+  },
+  "visual-5": {
+    "file": "visual-5.webp",
+    "source": "image-1c6670bfbb51f8.jpg",
+    "size": [
+      1121,
+      1402
+    ],
+    "bytes": 360372
+  },
+  "visual-6": {
+    "file": "visual-6.webp",
+    "source": "image-1b114d65a1136a.jpg",
+    "size": [
+      1672,
+      941
+    ],
+    "bytes": 807930
+  },
+  "visual-7": {
+    "file": "visual-7.webp",
+    "source": "image-e80f40ee44ad40.jpg",
+    "size": [
+      1673,
+      942
+    ],
+    "bytes": 264184
+  },
+  "visual-8": {
+    "file": "visual-8.webp",
+    "source": "image-d52f62b75bbd0e.jpg",
+    "size": [
+      1250,
+      1254
+    ],
+    "bytes": 254270
+  },
+  "visual-9": {
+    "file": "visual-9.webp",
+    "source": "image-a7982e3b53f893.jpg",
+    "size": [
+      1674,
+      940
+    ],
+    "bytes": 359090
+  },
+  "model": {
+    "file": "model.webp",
+    "source": "ai-bebddbe73fd4bd.png",
+    "size": [
+      1672,
+      941
+    ],
+    "bytes": 218324
+  },
+  "phone": {
+    "file": "phone.webp",
+    "source": "ai-a2c9417fdc4036.png",
+    "size": [
+      1122,
+      1402
+    ],
+    "bytes": 153426
+  }
+}
