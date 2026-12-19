@@ -18,3 +18,7 @@ body a[href]:not(:has(img)):not(:has(svg)):not(.toc-link):hover,body a[href]:not
 .toc-link>span:nth-child(2){width:fit-content;background:linear-gradient(currentColor,currentColor) left bottom/0% 1px no-repeat;transition:background-size .32s cubic-bezier(.22,1,.36,1)}.toc-link:hover>span:nth-child(2),.toc-link:focus-visible>span:nth-child(2){background-size:100% 1px}
 .sv-layout a text,.sv-layout a text tspan{transition:fill .22s ease}.sv-layout a:hover text,.sv-layout a:focus-visible text{text-decoration:none}.sv-link-underline{fill:none;stroke:#ff801c;stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;pointer-events:none;transition:stroke-dashoffset .34s cubic-bezier(.22,1,.36,1)}.sv-layout a:hover .sv-link-underline,.sv-layout a:focus-visible .sv-link-underline{stroke-dashoffset:0}.sv-footer .sv-link-underline{stroke:#101010}
 @media(prefers-reduced-motion:reduce){body a[href],.toc-link>span:nth-child(2),.sv-layout a text,.sv-layout a text tspan,.sv-link-underline{transition:none!important}}
+/* Reveal each underline symmetrically from its center. */
+body a[href]:not(:has(img)):not(:has(svg)):not(.toc-link),.toc-link>span:nth-child(2){background-position:center bottom}
+.sv-link-underline{stroke-dasharray:0 1;stroke-dashoffset:-.5;transition:stroke-dasharray .34s cubic-bezier(.22,1,.36,1),stroke-dashoffset .34s cubic-bezier(.22,1,.36,1)}
+.sv-layout a:hover .sv-link-underline,.sv-layout a:focus-visible .sv-link-underline{stroke-dasharray:1 0;stroke-dashoffset:0}
