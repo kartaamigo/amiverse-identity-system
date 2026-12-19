@@ -1,0 +1,116 @@
+[
+  {
+    "number": 2,
+    "name": "02_Contents",
+    "file": "assets/author-spreads/02_Contents.js",
+    "bytes": 23476
+  },
+  {
+    "number": 3,
+    "name": "03_Introduction",
+    "file": "assets/author-spreads/03_Introduction.js",
+    "bytes": 14850
+  },
+  {
+    "number": 4,
+    "name": "04_Philosophy",
+    "file": "assets/author-spreads/04_Philosophy.js",
+    "bytes": 129163
+  },
+  {
+    "number": 5,
+    "name": "05_Brand_Architecture",
+    "file": "assets/author-spreads/05_Brand_Architecture.js",
+    "bytes": 136853
+  },
+  {
+    "number": 6,
+    "name": "06_Visual_Language",
+    "file": "assets/author-spreads/06_Visual_Language.js",
+    "bytes": 191024
+  },
+  {
+    "number": 7,
+    "name": "07_Logo_System",
+    "file": "assets/author-spreads/07_Logo_System.js",
+    "bytes": 36686
+  },
+  {
+    "number": 8,
+    "name": "08_Logo_Variants",
+    "file": "assets/author-spreads/08_Logo_Variants.js",
+    "bytes": 38852
+  },
+  {
+    "number": 9,
+    "name": "09_Clear_Space",
+    "file": "assets/author-spreads/09_Clear_Space.js",
+    "bytes": 32404
+  },
+  {
+    "number": 10,
+    "name": "10_Usage_Rules",
+    "file": "assets/author-spreads/10_Usage_Rules.js",
+    "bytes": 74952
+  },
+  {
+    "number": 11,
+    "name": "11_Color_System",
+    "file": "assets/author-spreads/11_Color_System.js",
+    "bytes": 17071
+  },
+  {
+    "number": 12,
+    "name": "12_Typography",
+    "file": "assets/author-spreads/12_Typography.js",
+    "bytes": 17925
+  },
+  {
+    "number": 13,
+    "name": "13_Graphic_Elements",
+    "file": "assets/author-spreads/13_Graphic_Elements.js",
+    "bytes": 100688
+  },
+  {
+    "number": 14,
+    "name": "14_Patterns",
+    "file": "assets/author-spreads/14_Patterns.js",
+    "bytes": 391507
+  },
+  {
+    "number": 15,
+    "name": "15_Photography",
+    "file": "assets/author-spreads/15_Photography.js",
+    "bytes": 14982
+  },
+  {
+    "number": 16,
+    "name": "16_Social_Identity",
+    "file": "assets/author-spreads/16_Social_Identity.js",
+    "bytes": 122146
+  },
+  {
+    "number": 17,
+    "name": "17_Merch_Hero",
+    "file": "assets/author-spreads/17_Merch_Hero.js",
+    "bytes": 14387
+  },
+  {
+    "number": 18,
+    "name": "18_Merch_Gallery",
+    "file": "assets/author-spreads/18_Merch_Gallery.js",
+    "bytes": 14785
+  },
+  {
+    "number": 19,
+    "name": "19_Assets",
+    "file": "assets/author-spreads/19_Assets.js",
+    "bytes": 30535
+  },
+  {
+    "number": 20,
+    "name": "20_Closing",
+    "file": "assets/author-spreads/20_Closing.js",
+    "bytes": 23630
+  }
+]
