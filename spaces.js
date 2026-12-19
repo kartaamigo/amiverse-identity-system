@@ -64,6 +64,7 @@
   };
   if (window.ExpandedBooks) ExpandedBooks.install(books);
   if (window.InteractiveIdentity) InteractiveIdentity.install(books);
+  if (window.BrandExperience) BrandExperience.install(books);
   let positions = {};
   try { positions = JSON.parse(sessionStorage.getItem('amv-book-positions') || '{}'); } catch { /* Storage is optional. */ }
   const main = document.createElement('main');
@@ -153,6 +154,7 @@
   originalMain.replaceWith(main);
   if (window.ExpandedBooks) ExpandedBooks.activate();
   if (window.InteractiveIdentity) InteractiveIdentity.activate();
+  if (window.BrandExperience) BrandExperience.activate();
   const switcher = document.createElement('nav');
   switcher.className = 'space-switcher';
   switcher.setAttribute('aria-label', 'Направления Amiverse');
@@ -265,7 +267,7 @@
     if (!books[key]) key = 'amiverse';
     showSpace(key, initial);
     if (key === 'amiverse') {
-      const aliases={naming:'introduction',history:'introduction',mission:'philosophy',values:'philosophy',creative:'architecture',sezer:'architecture',logo:'identity',wordmark:'identity',symbol:'identity',versions:'identity',backgrounds:'identity',construction:'identity',clearspace:'identity',minimum:'identity',correct:'identity',incorrect:'identity',typography:'palette',colors:'palette',patterns:'graphics',mascot:'graphics',dynamic:'motion',digital:'applications',social:'applications',merch:'applications',advertising:'applications',closing:'assets'};
+      const aliases={naming:'introduction',history:'introduction',mission:'philosophy',values:'philosophy',creative:'architecture',sezer:'architecture',logo:'identity',wordmark:'identity',symbol:'identity',versions:'identity',backgrounds:'identity',construction:'identity',clearspace:'identity',minimum:'identity',correct:'identity',incorrect:'identity',typography:'palette',colors:'palette',patterns:'graphics',mascot:'graphics',dynamic:'graphics',motion:'graphics',digital:'applications',social:'social',merch:'applications',advertising:'applications',closing:'assets'};
       chapter=aliases[chapter]||chapter;
     }
     if (chapter) {
