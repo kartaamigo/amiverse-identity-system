@@ -111,6 +111,8 @@
       cover.querySelector('h1').innerHTML = Reform.image('reform-logo.svg', 'RE:FORM — оригинальный логотип', 'reform-hero-logo', true);
       cover.querySelector('.direction-title>.technical').textContent = 'SEZER / FOUNDER & CREATIVE DIRECTOR';
       cover.querySelector('.direction-title>p').innerHTML = '<span class="rf-cover-descriptor">TECHNOLOGY <b>×</b> DESIGN <b>×</b> LIFE</span><br>Руководство по визуальной идентичности бренда';
+      cover.querySelector('.direction-title h1').append(cover.querySelector('.rf-cover-descriptor'));
+      cover.querySelector('.direction-title>p br').remove();
     }
     if (key === 'soulart') {
       cover.querySelector('h1').innerHTML = '<img class="soulart-hero-logo" src="assets/soulart/soulart-logo.svg" alt="SoulArt — оригинальный логотип" width="1922" height="600">';
