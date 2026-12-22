@@ -399,7 +399,9 @@
   logoMotion.className = 'logo-motion';
   const logoFloat = document.createElement('div');
   logoFloat.className = 'logo-float';
-  const originalLogo = wordmark.querySelector('img');
+  const oldLogo=wordmark.querySelector('img');
+  const originalLogo=new DOMParser().parseFromString(AmiverseCoverSvg,'image/svg+xml').documentElement;originalLogo.classList.add('cover-vector');originalLogo.setAttribute('role','img');originalLogo.setAttribute('aria-label','Amiverse — оригинальный логотип');oldLogo.replaceWith(originalLogo);
+  const logoGroup=document.createElementNS(originalLogo.namespaceURI,'g');const floatGroup=document.createElementNS(originalLogo.namespaceURI,'g');[...originalLogo.children].filter(e=>e.tagName!=='defs').forEach(e=>floatGroup.append(e));const floatAnimation=document.createElementNS(originalLogo.namespaceURI,'animateTransform');Object.entries({attributeName:'transform',type:'translate',values:'0 0;0 -7;0 0',dur:'8s',repeatCount:'indefinite',calcMode:'spline',keyTimes:'0;.5;1',keySplines:'.42 0 .58 1;.42 0 .58 1'}).forEach(([k,v])=>floatAnimation.setAttribute(k,v));floatGroup.append(floatAnimation);logoGroup.append(floatGroup);originalLogo.append(logoGroup);
   originalLogo.replaceWith(logoMotion);
   logoMotion.append(logoFloat);
   logoFloat.append(originalLogo);
@@ -416,11 +418,11 @@
       logoFrame = 0; previousTime = 0;
       logoMotion.style.willChange = '';
     } else logoFrame = requestAnimationFrame(animateLogo);
-    logoMotion.style.transform = `translate(${logoX.toFixed(3)}px, ${logoY.toFixed(3)}px)`;
+    const ratio=1893.18/Math.max(1,originalLogo.clientWidth);logoGroup.setAttribute('transform',`translate(${logoX*ratio} ${logoY*ratio})`);
   }
   function moveLogo(x, y) {
     targetX = x; targetY = y;
-    if (!logoFrame) { logoMotion.style.willChange = 'transform'; logoFrame = requestAnimationFrame(animateLogo); }
+    if (!logoFrame) { logoMotion.style.willChange = ''; logoFrame = requestAnimationFrame(animateLogo); }
   }
   wordmark.addEventListener('pointermove', event => {
     if (!finePointer.matches || reducedMotion.matches || event.pointerType !== 'mouse') return;
@@ -433,13 +435,14 @@
   function stopLogo() {
     cancelAnimationFrame(logoFrame); logoFrame = 0; previousTime = 0;
     logoX = logoY = targetX = targetY = 0;
-    logoMotion.style.transform = ''; logoMotion.style.willChange = '';
+    logoMotion.style.transform = ''; logoMotion.style.willChange = '';logoGroup.removeAttribute('transform');if(reducedMotion.matches){originalLogo.pauseAnimations();originalLogo.setCurrentTime(0);}else originalLogo.unpauseAnimations();
   }
   reducedMotion.addEventListener('change', stopLogo);
   finePointer.addEventListener('change', stopLogo);
   addEventListener('blur', stopLogo);
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopLogo(); });
   addEventListener('resize', () => updateProgress(current));
-  route(location.hash, true);
+  stopLogo();
+  route(location.hash || '#/amiverse/cover', true);
   requestAnimationFrame(() => { main.classList.add('spaces-ready'); updateProgress(current); });
 })();
