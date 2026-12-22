@@ -66,6 +66,7 @@
   if (window.InteractiveIdentity) InteractiveIdentity.install(books);
   if (window.BrandExperience) BrandExperience.install(books);
   if (window.AuthorLayouts) AuthorLayouts.install(books);
+  SoulArtBook.install(books);
   let positions = {};
   try { positions = JSON.parse(sessionStorage.getItem('amv-book-positions') || '{}'); } catch { /* Storage is optional. */ }
   const main = document.createElement('main');
@@ -134,7 +135,7 @@
     const toc = contents.querySelector('nav');
     toc.removeAttribute('id');
     toc.setAttribute('aria-label', `Содержание ${book.title}`);
-    const pageNumber = i => book.interactive ? num(i+1) : book.expanded ? num(i+2) : num(i);
+    const pageNumber = i => book.sourceStart ? num(i+book.sourceStart) : book.interactive ? num(i+1) : book.expanded ? num(i+2) : num(i);
     toc.innerHTML = (book.expanded&&!book.interactive?`<a class="toc-link" href="#/${key}/cover"><span>01</span><span>Обложка</span><span></span></a>`:'')+book.chapters.map((chapter, i) => `<a class="toc-link" href="#/${key}/${book.slugs[i]}"><span>${pageNumber(i)}</span><span>${chapter.querySelector('h2').textContent}</span><span></span></a>`).join('');
     const doc = document.createElement('div');
     doc.className = 'document';
@@ -159,6 +160,7 @@
   if (window.InteractiveIdentity) InteractiveIdentity.activate();
   if (window.BrandExperience) BrandExperience.activate();
   if (window.AuthorLayouts) AuthorLayouts.activate();
+  SoulArtBook.activate();
   const switcher = document.createElement('nav');
   switcher.className = 'space-switcher';
   switcher.setAttribute('aria-label', 'Направления Amiverse');

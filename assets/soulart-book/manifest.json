@@ -1,0 +1,135 @@
+[
+  {
+    "page": 1,
+    "paths": 64,
+    "images": 19,
+    "text": "",
+    "bytes": 86027
+  },
+  {
+    "page": 2,
+    "paths": 179,
+    "images": 18,
+    "text": "",
+    "bytes": 83452
+  },
+  {
+    "page": 3,
+    "paths": 179,
+    "images": 15,
+    "text": "",
+    "bytes": 81953
+  },
+  {
+    "page": 4,
+    "paths": 103,
+    "images": 9,
+    "text": "T E C H N O L O G Y\nD E S I G N\nL I F E\nARCHITECTURE\n",
+    "bytes": 111720
+  },
+  {
+    "page": 5,
+    "paths": 166,
+    "images": 17,
+    "text": "T H E S o u l A r t L O G O S Y S T E M\nM A S C O T\nL E T T E R I N G\nU N D E R L I N E\n",
+    "bytes": 181121
+  },
+  {
+    "page": 6,
+    "paths": 249,
+    "images": 13,
+    "text": "FALL COLOR (PRIMARY)\nMONOCHROME (B/W)\nINVERSE (WHITE ON BLACK)\nPROFILE (MASCOT ONLY)\n",
+    "bytes": 314556
+  },
+  {
+    "page": 7,
+    "paths": 299,
+    "images": 13,
+    "text": "APPROVED LAYOUTS\nCOLOR\nMONOCHROME\nINVERSE\nPROFILE\n",
+    "bytes": 336085
+  },
+  {
+    "page": 8,
+    "paths": 222,
+    "images": 13,
+    "text": "X = высота защитного поля.\nНе размещать текст и графику\nвнутри этой зоны.\nМинимальный размер \nдля экрана 160 px ≈ 50,5 px\nCLEAR SPACE (PRIMARY LOGO)\n30 mm\n≈ 12,6 mm\n95 mm\n40 mm\nMINIMUM SIZE (SIGNATURE)\nX = CLEAR SPACE UNIT\nPROTECTION AREA\nMINIMUM SIZE\nSCALING\n",
+    "bytes": 244446
+  },
+  {
+    "page": 9,
+    "paths": 284,
+    "images": 18,
+    "text": "CORRECT\nUSAGE\nINCORRECT\nUSAGE\n",
+    "bytes": 375253
+  },
+  {
+    "page": 10,
+    "paths": 93,
+    "images": 9,
+    "text": "#101010\n60%\n#F5F2ED\n25%\n#C4492B\n3%\n#FBAC90\n2%\n#FF801C\n10%\n",
+    "bytes": 49582
+  },
+  {
+    "page": 11,
+    "paths": 411,
+    "images": 13,
+    "text": "Аа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк Лл Мм \nНн\nОо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ъъ \nЫы Ьь Ээ Юю Яя\nAa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm\nNn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz\n0123456789\n! ? @ # $ % ^ & * ( ) [ ] { } < >\n- – — _ + = / \\ | : ; . , … ' \" « »\n№ \u001e € £ ¥ © ® ™ ° ± × ÷\nАа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк \nЛл Мм Нн\nОо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш \nЩщ Ъъ Ыы Ьь Ээ Юю Яя\nAa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm\nNn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy \nZz\n0123456789\n! ? @ # $ % ^ & * ( ) [ ] { } < >\n- – — _ + = / \\ | : ; . , … ' \" « »\n№ ₽ € £ ¥ © ® ™ ° ± × ÷\nTheater\nMontserrat Light\nTEXT / GROTESK\n>> SOULART_01\nV1.0\n",
+    "bytes": 297716
+  },
+  {
+    "page": 12,
+    "paths": 7,
+    "images": 31,
+    "text": "",
+    "bytes": 8516
+  },
+  {
+    "page": 13,
+    "paths": 2,
+    "images": 3,
+    "text": "",
+    "bytes": 1277
+  },
+  {
+    "page": 14,
+    "paths": 448,
+    "images": 13,
+    "text": "CHARACTER\nOVERVIEW\nSOULART MASCOT\nTHE ARTIST ALTER EGO\nCURIOUS / CREATIVE\nRESTLESS / EXPLARING\n",
+    "bytes": 365380
+  },
+  {
+    "page": 15,
+    "paths": 62,
+    "images": 23,
+    "text": "STYLE ELEMENTS\nPALETTE\nILLUSTRATION\nVISUAL VOCABULARY\nFOR CONSISTENT\nSOULART ILLUSTRATION\n",
+    "bytes": 37559
+  },
+  {
+    "page": 16,
+    "paths": 12,
+    "images": 1,
+    "text": "PHOto\ndirection\n",
+    "bytes": 6841
+  },
+  {
+    "page": 17,
+    "paths": 11,
+    "images": 4,
+    "text": "DESIGN\nDIGITAL\n",
+    "bytes": 5586
+  },
+  {
+    "page": 18,
+    "paths": 16,
+    "images": 7,
+    "text": "Objects \n& details\n",
+    "bytes": 9821
+  },
+  {
+    "page": 19,
+    "paths": 30,
+    "images": 3,
+    "text": "",
+    "bytes": 6986
+  }
+]
