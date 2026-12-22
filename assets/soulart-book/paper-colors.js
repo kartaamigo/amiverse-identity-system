@@ -1,0 +1,1 @@
+window.SoulArtPaperColors=["#f3ece3", "#dfd6ca", "#ddd5c9", "#dfd6ca", "#f3ece3", "#f3ece3", "#f3ece3", "#f3ece3", "#f3ece3", "#eeeae4", "#f3ece3", "#f3ece3", "#f3ece3", "#f3ece3", "#f3ece3", "#f4ece3", "#f0eae1", "#f2ebe2", "#f3ece3"];
