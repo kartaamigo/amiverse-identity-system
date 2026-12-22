@@ -8,10 +8,10 @@
   },
   {
     "page": 2,
-    "paths": 179,
-    "images": 18,
+    "paths": 180,
+    "images": 20,
     "text": "",
-    "bytes": 83452
+    "bytes": 84129
   },
   {
     "page": 3,
@@ -67,69 +67,97 @@
     "paths": 93,
     "images": 9,
     "text": "#101010\n60%\n#F5F2ED\n25%\n#C4492B\n3%\n#FBAC90\n2%\n#FF801C\n10%\n",
-    "bytes": 49582
+    "bytes": 49577
   },
   {
     "page": 11,
-    "paths": 411,
+    "paths": 418,
     "images": 13,
-    "text": "Аа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк Лл Мм \nНн\nОо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ъъ \nЫы Ьь Ээ Юю Яя\nAa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm\nNn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz\n0123456789\n! ? @ # $ % ^ & * ( ) [ ] { } < >\n- – — _ + = / \\ | : ; . , … ' \" « »\n№ \u001e € £ ¥ © ® ™ ° ± × ÷\nАа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк \nЛл Мм Нн\nОо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш \nЩщ Ъъ Ыы Ьь Ээ Юю Яя\nAa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm\nNn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy \nZz\n0123456789\n! ? @ # $ % ^ & * ( ) [ ] { } < >\n- – — _ + = / \\ | : ; . , … ' \" « »\n№ ₽ € £ ¥ © ® ™ ° ± × ÷\nTheater\nMontserrat Light\nTEXT / GROTESK\n>> SOULART_01\nV1.0\n",
-    "bytes": 297716
+    "text": "Аа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк Лл Мм \nНн\nОо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ъъ \nЫы Ьь Ээ Юю Яя\nAa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm\nNn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz\n0123456789\n! ? @ # $ % ^ & * ( ) [ ] { } < >\n- – — _ + = / \\ | : ; . , … ' \" « »\n№ \u001e € £ ¥ © ® ™ ° ± × ÷\nАа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк \nЛл Мм Нн\nОо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш \nЩщ Ъъ Ыы Ьь Ээ Юю Яя\nAa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm\nNn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy \nZz\n0123456789\n! ? @ # $ % ^ & * ( ) [ ] { } < >\n- – — _ + = / \\ | : ; . , … ' \" « »\n№ ₽ € £ ¥ © ® ™ ° ± × ÷\nTheater\nMontserrat Light\nTEXT / GROTESK\n>> SOULART_01\nV1.0\nDISPLAY\nTEXT \nPRINT PHYTHM\n",
+    "bytes": 303282
   },
   {
     "page": 12,
-    "paths": 7,
-    "images": 31,
-    "text": "",
-    "bytes": 8516
+    "paths": 41,
+    "images": 33,
+    "text": "MARKS AND LINES\nTEXTURES\nCOLLAGE / PRINT\n",
+    "bytes": 31466
   },
   {
     "page": 13,
-    "paths": 2,
-    "images": 3,
-    "text": "",
-    "bytes": 1277
+    "paths": 6351,
+    "images": 7,
+    "text": "PATTERN\nPATTERN VARIANTS\nPHYTHM & FLOW\nSURFACE EXAMPLES\nPRINT LANGUAGE\n",
+    "bytes": 10778771
   },
   {
     "page": 14,
     "paths": 448,
     "images": 13,
     "text": "CHARACTER\nOVERVIEW\nSOULART MASCOT\nTHE ARTIST ALTER EGO\nCURIOUS / CREATIVE\nRESTLESS / EXPLARING\n",
-    "bytes": 365380
+    "bytes": 365378
   },
   {
     "page": 15,
-    "paths": 62,
+    "paths": 61,
     "images": 23,
     "text": "STYLE ELEMENTS\nPALETTE\nILLUSTRATION\nVISUAL VOCABULARY\nFOR CONSISTENT\nSOULART ILLUSTRATION\n",
-    "bytes": 37559
+    "bytes": 37140
   },
   {
     "page": 16,
-    "paths": 12,
-    "images": 1,
-    "text": "PHOto\ndirection\n",
-    "bytes": 6841
+    "paths": 14,
+    "images": 2,
+    "text": "PHOto direction\n",
+    "bytes": 7295
   },
   {
     "page": 17,
-    "paths": 11,
+    "paths": 12,
     "images": 4,
     "text": "DESIGN\nDIGITAL\n",
-    "bytes": 5586
+    "bytes": 5750
   },
   {
     "page": 18,
     "paths": 16,
     "images": 7,
     "text": "Objects \n& details\n",
-    "bytes": 9821
+    "bytes": 9819
   },
   {
     "page": 19,
-    "paths": 30,
+    "paths": 78,
+    "images": 6,
+    "text": "",
+    "bytes": 23031
+  },
+  {
+    "page": 20,
+    "paths": 2,
     "images": 3,
     "text": "",
-    "bytes": 6986
+    "bytes": 1278
+  },
+  {
+    "page": 21,
+    "paths": 0,
+    "images": 0,
+    "text": "",
+    "bytes": 282
+  },
+  {
+    "page": 22,
+    "paths": 0,
+    "images": 0,
+    "text": "",
+    "bytes": 282
+  },
+  {
+    "page": 23,
+    "paths": 1,
+    "images": 2,
+    "text": "",
+    "bytes": 994
   }
 ]

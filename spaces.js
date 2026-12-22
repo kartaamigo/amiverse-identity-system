@@ -327,6 +327,8 @@
     const next = order[order.indexOf(current) + (event.key === 'ArrowRight' ? 1 : -1)];
     if (next) { event.preventDefault(); navigate(next); }
   });
+  addEventListener('keydown',event=>{if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.altKey||event.target.closest('input,textarea,select,[contenteditable=true]'))return;const panel=books[current].panel;const steps={ArrowDown:120,ArrowUp:-120,PageDown:panel.clientHeight*.85,PageUp:-panel.clientHeight*.85};if(event.key in steps){event.preventDefault();panel.scrollBy({top:steps[event.key],behavior:reducedMotion.matches?'instant':'smooth'});}else if(event.key==='End'||event.key==='Home'){event.preventDefault();panel.scrollTo({top:event.key==='End'?panel.scrollHeight:0,behavior:reducedMotion.matches?'instant':'smooth'});}});
+  books.sezer.panel.addEventListener('wheel',event=>{if(event.ctrlKey||Math.abs(event.deltaY)<=Math.abs(event.deltaX))return;event.stopPropagation();},{passive:true});
   const gestureBlocked = target => target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"]),[data-horizontal-scroll]');
   let wheelTotal = 0, wheelSign = 0, wheelAt = 0, wheelLock = 0, wheelSwitched = false;
   main.addEventListener('wheel', event => {

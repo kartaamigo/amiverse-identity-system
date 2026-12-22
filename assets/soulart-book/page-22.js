@@ -1,0 +1,1 @@
+window.SoulArtBook.register(22,"<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:ns1=\"http://www.inkscape.org/namespaces/inkscape\" version=\"1.1\" viewBox=\"0 0 1920 1080\" class=\"sa-source-svg\" role=\"img\" aria-label=\"SoulArt — разворот 22\">\n<g>\n<g ns1:groupmode=\"layer\" ns1:label=\"Слой 1\">\n</g>\n</g>\n</svg>");
