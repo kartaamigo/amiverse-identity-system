@@ -3,3 +3,10 @@
 .contact-footer-soulart .contact-art-front img{filter:none;width:62%;height:auto;max-height:190px;object-fit:contain}.contact-footer-soulart .contact-art-front{gap:12px}
 .contact-footer-amiverse .contact-art-front img{width:84%;height:auto}.contact-footer-sezer .contact-art-front img{filter:none;width:46%;height:auto;max-height:200px;object-fit:contain}
 .contact-art-back,.contact-art-front>span{display:none!important}.contact-art-front{background:transparent!important;border:0!important;border-radius:0!important;transform:none!important;gap:0;box-shadow:none}.contact-art{aspect-ratio:1.35}.contact-footer-soulart .contact-art-front img{width:64%;max-height:230px}.contact-footer-amiverse .contact-art-front img{width:100%}.contact-footer-sezer .contact-art-front img{width:48%;max-height:230px}
+
+/* Contact signatures: original symbols, direction-specific scale. */
+.contact-footer-soulart .contact-art-front{background:#f5f2ed!important;padding:20px;inset:0 12px;}
+.contact-footer-soulart .contact-art-front img{width:88%;max-height:300px;}
+.contact-footer-amiverse .contact-art-front img{width:64%;max-height:280px;object-fit:contain;}
+.contact-footer-sezer .contact-art-front img{width:62%;max-height:290px;}
+@media(max-width:750px){.contact-footer-soulart .contact-art-front{padding:14px;}.contact-footer-soulart .contact-art-front img{max-height:220px;}}

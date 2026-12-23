@@ -1,0 +1,7 @@
+
+/* English reading compositions for source text that was converted to outlines. */
+html[lang=en] #space-amiverse .sv-chapter:is([data-slug=philosophy],[data-slug=architecture],[data-slug=language])>.sv-spread{display:none}
+html[lang=en] #space-amiverse .sv-chapter:is([data-slug=philosophy],[data-slug=architecture],[data-slug=language])>.sv-tools{border:0;padding:0;margin:0}
+html[lang=en] #space-amiverse .sv-chapter:is([data-slug=philosophy],[data-slug=architecture],[data-slug=language])>.sv-tools>summary{display:none}
+html[lang=en] [data-outline-ru]{display:none}
+html[lang=ru] .source-english-text{display:none}

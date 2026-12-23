@@ -5,7 +5,7 @@
   const originalContents = document.querySelector('#contents');
   const originalSections = [...document.querySelectorAll('.chapter')];
   const originalFooter = document.querySelector('footer');
-  const labels = { soulart: 'SoulArt', amiverse: 'Amiverse', sezer: 'Sezer / RE:FORM' };
+  const labels = { soulart: 'SoulArt', amiverse: 'Amiverse', sezer: 'RE:FORM' };
   const order = ['soulart', 'amiverse', 'sezer'];
   const sourcePage = (index, caption) => Reform.visualExample(caption);
   const blank = (heading, text = 'Авторские материалы будут добавлены позже. Правила пока не утверждены.') => pending(heading, text);
@@ -60,7 +60,7 @@
   const books = {
     soulart: { title: 'SoulArt', titleLines: 'Творчество.<br>Авторский почерк.', copy: 'Творческое направление Amiverse. Авторский логотип и структура будущего брендбука.', slugs: ['philosophy', 'logos', 'palette', 'typography', 'graphics', 'applications', 'assets'], chapters: soulChapters },
     amiverse: { title: 'Amiverse', titleLines: 'Одна вселенная.<br>Множество<br><em>проявлений.</em>', copy: 'Краткий экскурс по авторской вселенной и её визуальному языку.', slugs: ['introduction', 'philosophy', 'architecture', 'language', 'identity', 'assets'], chapters: centerChapters },
-    sezer: { title: 'Sezer / RE:FORM', titleLines: 'Технологии.<br>Новая форма.', copy: 'Цифровая личность Sezer и авторский брендбук RE:FORM.', slugs: ['introduction', 'philosophy', 'pixel', 'reform', 'logos', 'palette', 'typography', 'graphics', 'applications', 'assets'], chapters: sezerChapters }
+    sezer: { title: 'RE:FORM', titleLines: 'Технологии.<br>Новая форма.', copy: 'Цифровая личность Sezer и авторский брендбук RE:FORM.', slugs: ['introduction', 'philosophy', 'pixel', 'reform', 'logos', 'palette', 'typography', 'graphics', 'applications', 'assets'], chapters: sezerChapters }
   };
   if (window.ExpandedBooks) ExpandedBooks.install(books);
   if (window.InteractiveIdentity) InteractiveIdentity.install(books);
@@ -164,7 +164,7 @@
   const switcher = document.createElement('nav');
   switcher.className = 'space-switcher';
   switcher.setAttribute('aria-label', 'Направления Amiverse');
-  switcher.innerHTML = order.map(key => `<a href="#/${key}" data-space-link="${key}" aria-controls="space-${key}">${key === 'sezer' ? 'Sezer' : labels[key]}</a>`).join('');
+  switcher.innerHTML = order.map(key => `<a href="#/${key}" data-space-link="${key}" aria-controls="space-${key}">${labels[key]}</a>`).join('');
   document.querySelector('.topbar>span').replaceWith(switcher);
   document.querySelector('.topbar>a').href = '#/amiverse/cover';
   const controls = document.createElement('nav');
