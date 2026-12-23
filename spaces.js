@@ -152,7 +152,8 @@
     const footer = originalFooter.cloneNode(true);
     footer.querySelector('span').innerHTML = `${book.title}<br>${book.expanded?'Брендбук / Проект 1.0':'Система идентичности / Версия 0.2'}`;
     footer.querySelector('a').href = `#/${key}/cover`;
-    panel.append(cover, contents, doc, footer);
+    panel.append(cover, contents, doc);
+    if (key !== 'sezer') panel.append(footer);
     track.append(panel);
   }
   originalMain.replaceWith(main);
