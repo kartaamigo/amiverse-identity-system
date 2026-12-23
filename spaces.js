@@ -443,6 +443,9 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopLogo(); });
   addEventListener('resize', () => updateProgress(current));
   stopLogo();
-  route(location.hash || '#/amiverse/cover', true);
+  // A refresh always returns to the AMIVERSE cover; first-open deep links still work.
+  const refreshed = performance.getEntriesByType('navigation')[0]?.type === 'reload';
+  if (refreshed) history.replaceState(null, '', '#/amiverse/cover');
+  route(refreshed ? '#/amiverse/cover' : location.hash || '#/amiverse/cover', true);
   requestAnimationFrame(() => { main.classList.add('spaces-ready'); updateProgress(current); });
 })();

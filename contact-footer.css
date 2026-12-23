@@ -10,3 +10,8 @@
 .contact-footer-amiverse .contact-art-front img{width:64%;max-height:280px;object-fit:contain;}
 .contact-footer-sezer .contact-art-front img{width:62%;max-height:290px;}
 @media(max-width:750px){.contact-footer-soulart .contact-art-front{padding:14px;}.contact-footer-soulart .contact-art-front img{max-height:220px;}}
+
+/* SoulArt: the source paper texture and a torn edge, behind the original head. */
+.contact-footer-soulart .contact-art-front{background:transparent!important;overflow:visible;}
+.contact-footer-soulart .contact-art-front::before{content:'';position:absolute;inset:0;background:#f5f2ed url('assets/soulart-book/cream-paper.png') center/cover;transform:rotate(-3deg);clip-path:polygon(1% 3%,13% 1%,25% 2%,39% 0,52% 2%,67% 1%,81% 3%,98% 1%,100% 15%,98% 29%,100% 44%,98% 60%,100% 76%,98% 98%,84% 100%,69% 98%,52% 100%,36% 98%,20% 100%,1% 98%,3% 82%,0 66%,2% 49%,0 32%,2% 17%);}
+.contact-footer-soulart .contact-art-front img{position:relative;z-index:1;}
